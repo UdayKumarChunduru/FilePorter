@@ -35,7 +35,7 @@ If FilePorter helps streamline your workflow, [give it a star on GitHub](https:/
 |---------|----------|------------------|----------------|----------------|----------------------------|
 | Telegram | Yes | Yes/Bot Token | No | ✔ Enabled | 2GB file limit (configurable), supports bots, any chat destination, auto-splitting |
 | GoFile | Yes | No | Premium	| ✔ Enabled | Public API available, rclone for premium account users     |
-| PixelDrain | No | Yes | Premium	| ✘ Disabled | Requires API key, rclone for premium account users    |
+| PixelDrain | Yes | Yes | Premium	| ✘ Disabled | Requires API key, rclone for premium account users    |
 | SourceForge | Yes | Yes | No | ✘ Disabled | Requires pre-created project                             |
 | Google Drive | Yes | Yes | Yes | ✘ Disabled | Requires rclone configuration                          |
 | OneDrive | Yes | Yes | Yes | ✘ Disabled | Requires rclone configuration                              |
@@ -266,7 +266,7 @@ _Telegram Upload Documentation: [click here](https://github.com/Nekmo/telegram-u
 - **Key Features:**
   - **User Accounts:** Full 2GB/4GB file support, can send to any destination.
   - **Bot Tokens:** Alternative authentication, same file size limits as user accounts.
-    - - _The `telegram-upload.session` file is not needed when using a bot token._
+    - _The `telegram-upload.session` file is not needed when using a bot token._
     - _**Destination Flexibility:** Send to channels, groups, or users._
   - **Auto-Splitting:** Files exceeding limits are automatically chunked with merge instructions.
   - Supports custom paths for json and session files
