@@ -143,7 +143,7 @@ class UploadManager:
         elif 'UPLOAD_MANAGER_CONFIG_PATH' in os.environ:
             self.config_file = Path(os.environ['UPLOAD_MANAGER_CONFIG_PATH'])
         else:
-            self.config_file = self.config_dir / 'upload-manager.json'
+            self.config_file = self.config_dir / 'fileporter.json'
         
         # Set other config paths with environment variable support
         self.rclone_config = Path(os.environ.get('RCLONE_CONFIG_PATH', self.config_dir / 'rclone' / 'rclone.conf'))
@@ -1294,7 +1294,7 @@ class UploadManager:
 
 def main():
     parser = argparse.ArgumentParser(description='Upload files to multiple services')
-    parser.add_argument('--config', '-c', help='Path to upload-manager.json config file')
+    parser.add_argument('--config', '-c', help='Path to fileporter.json config file')
     parser.add_argument('files', nargs='*', help='Files or patterns to upload (default: *.zip, *.img)')
     args = parser.parse_args()
     show_banner()

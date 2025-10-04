@@ -112,8 +112,8 @@ curl -sSL https://raw.githubusercontent.com/UdayKumarChunduru/FilePorter/refs/he
 # With specific files or patterns (supports relative and absolute paths)
 curl -sSL https://raw.githubusercontent.com/UdayKumarChunduru/FilePorter/refs/heads/main/uploader.py | python3 - "file1.zip" "absolutepath/to/file2.img" "./file.mkv" "../../file1.mp4" 
 
-# Support for custom upload-manager.json path via command line argument
-curl -sSL https://raw.githubusercontent.com/UdayKumarChunduru/FilePorter/refs/heads/main/uploader.py | python3 - --config "custompath/upload-manager.json" "file1.zip" "absolutepath/to/file2.img" "./file.mkv" "../../file1.mp4"
+# Support for custom fileporter.json path via command line argument
+curl -sSL https://raw.githubusercontent.com/UdayKumarChunduru/FilePorter/refs/heads/main/uploader.py | python3 - --config "custompath/fileporter.json" "file1.zip" "absolutepath/to/file2.img" "./file.mkv" "../../file1.mp4"
 ```
 ### 💻 Download & Run Locally
 ```bash
@@ -138,11 +138,11 @@ python3 uploader.py "file1.zip" "absolutepath/to/file2.img" "./file.mkv" "../../
 _**Note:** All toggle options support multiple truthy/falsy values._  
 **Enable (True values):** `true`, `yes`, `y`, `1`  
 **Disable (False values):** `false`, `no`, `n`, `0`  
-**Configuration File:** `~/.config/upload-manager.json`
+**Configuration File:** `~/.config/fileporter.json`
 ```bash
-vim ~/.config/upload-manager.json
+vim ~/.config/fileporter.json
 or
-nano ~/.config/upload-manager.json
+nano ~/.config/fileporter.json
 ```
 ### JSON Configuration
 ```json
@@ -205,7 +205,7 @@ nano ~/.config/upload-manager.json
 Alternatively, configure using environment variables:
 ```bash
 # Config paths
-export UPLOAD_MANAGER_CONFIG_PATH="/home/user/custom/config.json"
+export UPLOAD_MANAGER_CONFIG_PATH="/home/user/custom/fileporter.json"
 export RCLONE_CONFIG_PATH="/home/user/custom/rclone.conf"
 export TELEGRAM_JSON_PATH="/home/user/custom/telegram.json"
 export TELEGRAM_SESSION_PATH="/home/user/custom/telegram.session"
